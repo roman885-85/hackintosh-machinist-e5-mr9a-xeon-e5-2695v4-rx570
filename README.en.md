@@ -1,5 +1,7 @@
 # Hackintosh: MACHINIST E5-MR9A · Xeon E5-2695 v4 · Radeon RX 570 · OpenCore 1.0.8
 
+[☕ Buy the author a coffee](https://ko-fi.com/romanbarakov)
+
 [🇺🇦 Українська](README.md) · 🇬🇧 English
 
 A working OpenCore **EFI** folder for a Chinese LGA2011-3 board with a Broadwell-EP server CPU
